@@ -1,0 +1,255 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El uso responsable de la tecnología</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f4f8;
+            margin: 0;
+            color: #333;
+        }
+
+        header {
+            background-color: #245b85;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        main {
+            max-width: 900px;
+            margin: 20px auto;
+            padding: 20px;
+            background-color: white;
+            border-radius: 10px;
+        }
+
+        section {
+            margin-bottom: 30px;
+        }
+
+        h2 {
+            color: #245b85;
+        }
+
+        h3 {
+            color: #367ba9;
+        }
+
+        img {
+            width: 100%;
+            max-width: 600px;
+            display: block;
+            margin: 20px auto;
+            border-radius: 10px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+
+        th, td {
+            border: 1px solid #ccc;
+            padding: 12px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #245b85;
+            color: white;
+        }
+
+        tr:nth-child(even) {
+            background-color: #eaf2f8;
+        }
+
+        a {
+            color: #1769aa;
+        }
+
+        input, button {
+            padding: 10px;
+            margin: 8px 0;
+        }
+
+        button {
+            background-color: #245b85;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .destacado {
+            background-color: #d9edf7;
+            padding: 15px;
+            border-left: 5px solid #245b85;
+            font-weight: bold;
+        }
+
+        footer {
+            background-color: #245b85;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>El uso responsable de la tecnología</h1>
+    </header>
+
+    <main>
+
+        <section>
+            <h2>La tecnología en nuestra vida cotidiana</h2>
+
+            <h3>¿Cómo utilizamos la tecnología?</h3>
+
+            <p>
+                La tecnología está presente en muchas actividades
+                de nuestra vida cotidiana. La utilizamos para
+                comunicarnos, estudiar, trabajar y entretenernos.
+            </p>
+
+            <p>
+                Es importante aprender a utilizar los dispositivos
+                digitales de manera responsable y equilibrar el
+                tiempo que dedicamos a cada actividad.
+            </p>
+        </section>
+
+        <section>
+            <h2>Recomendaciones para un uso responsable</h2>
+
+            <ul>
+                <li>Proteger nuestros datos personales.</li>
+                <li>Respetar a otras personas en Internet.</li>
+                <li>Equilibrar el tiempo frente a las pantallas.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Dispositivos tecnológicos</h2>
+
+            <img src="dispositivos-digitales.jpg"
+                 alt="Imagen de dispositivos digitales">
+
+        </section>
+
+        <section>
+            <h2>Datos sobre el uso digital</h2>
+
+            <p>
+                La siguiente tabla muestra las horas semanales
+                dedicadas a diferentes actividades digitales.
+            </p>
+
+            <table>
+                <tr>
+                    <th>Actividad digital</th>
+                    <th>Horas semanales</th>
+                </tr>
+
+                <tr>
+                    <td>Redes sociales</td>
+                    <td>12</td>
+                </tr>
+
+                <tr>
+                    <td>Videojuegos</td>
+                    <td>8</td>
+                </tr>
+
+                <tr>
+                    <td>Videos y entretenimiento</td>
+                    <td>10</td>
+                </tr>
+
+                <tr>
+                    <td>Tareas escolares</td>
+                    <td>6</td>
+                </tr>
+
+                <tr>
+                    <td>Búsqueda de información</td>
+                    <td>4</td>
+                </tr>
+            </table>
+
+            <p>
+                También puedes consultar la hoja de cálculo
+                completa en el siguiente enlace:
+            </p>
+
+            <a href="https://docs.google.com/spreadsheets/"
+               target="_blank">
+                Ver hoja de cálculo
+            </a>
+
+        </section>
+
+        <section>
+            <h2>Calculadora de tiempo digital</h2>
+
+            <label for="horas">
+                ¿Cuántas horas utilizas dispositivos por día?
+            </label>
+
+            <br>
+
+            <input type="number" id="horas" min="0"
+                   max="24" placeholder="Ingresá las horas">
+
+            <button id="calcular" onclick="calcularTiempo()">
+                Calcular
+            </button>
+
+            <p id="resultado"></p>
+
+            <p class="destacado" id="mensaje">
+                Recordá equilibrar el tiempo frente a las pantallas.
+            </p>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Taller de Informática - 3er año</p>
+        <p>Periodo de acompañamiento y evaluación</p>
+    </footer>
+
+    <script>
+        function calcularTiempo() {
+            let horas = Number(document.getElementById("horas").value);
+
+            if (document.getElementById("horas").value === "" ||
+                horas < 0 || horas > 24) {
+                document.getElementById("resultado").textContent =
+                    "Ingresá un número válido entre 0 y 24.";
+                return;
+            }
+
+            let semanal = horas * 7;
+
+            document.getElementById("resultado").textContent =
+                "Utilizás dispositivos " + horas +
+                " horas por día y " + semanal +
+                " horas por semana.";
+        }
+    </script>
+
+</body>
+</html>
